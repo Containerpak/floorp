@@ -4,7 +4,7 @@
   "name": "Floorp",
   "description": "Browse the web with a customizable Firefox-based browser.",
   "version": "12.17.2",
-  "image": "ghcr.io/containerpak/floorp@sha256:4c085cbf63deaca720b62a93a693e1185e0961a9297e85e9865750f8733faa72",
+  "image": "ghcr.io/containerpak/floorp@sha256:8e1ea44bc1429103a9a5b7c418719f0864e76d3a45c13e38a28691fd2be23683",
   "binaries": [
     "/usr/bin/floorp"
   ],
